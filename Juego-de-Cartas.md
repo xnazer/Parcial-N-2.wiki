@@ -1,5 +1,3 @@
-# Juego de Cartas
-
 En este juego se compite entre los jugadores para determinar quien es mejor acumulando cartas.
 
 ## Reglas del Juego
